@@ -16,6 +16,7 @@ if(one('#hello')&&!reduce&&document.documentElement.classList.contains('first-we
 const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n};
 function art(p){const a=el('div','fallback-art',p.name);a.style.setProperty('--art',p.color);return a}
 function media(p){if(!p.cover)return art(p);const i=el('img');i.src=p.cover;i.alt='';i.addEventListener('error',()=>i.replaceWith(art(p)),{once:true});return i}
+projects.find(p=>p.id==='gamervault').cover='../gamervault/assets/inicio.webp';
 projects.find(p=>p.id==='eclipsebot').cover='../eclipsebot/assets/screens/eclipsebot-inicio.png';
 const floating=one('.floating-preview'),pm=one('.preview-media');let hovering=null;
 function move(e){if(!floating)return;const w=floating.offsetWidth||420,h=floating.offsetHeight||280;const x=e.clientX+w+30<innerWidth?e.clientX+w/2+30:e.clientX-w/2-30;floating.style.left=Math.max(w/2+12,Math.min(innerWidth-w/2-12,x))+'px';floating.style.top=Math.max(h/2+12,Math.min(innerHeight-h/2-12,e.clientY))+'px'}
