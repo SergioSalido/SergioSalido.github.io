@@ -6,3 +6,14 @@
 
 /* Development team */
 .team-section{padding:80px 0 64px;border-top:1px solid var(--line);margin-top:60px}.team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}.team-card{display:flex;align-items:flex-start;gap:18px;border:1px solid var(--line);background:var(--panel);padding:24px;border-radius:12px;min-width:0}.team-card h3{margin:8px 0;font-size:23px;overflow-wrap:anywhere}.team-card p{margin:0 0 14px}.team-initial{display:grid;place-items:center;flex:0 0 64px;height:64px;border-radius:12px;border:1px solid #a060ed;color:#f5b5ff;background:#21112f;font-weight:800;font-size:23px}.team-initial.collaborator{color:#b8efff;background:#091c30;border-color:#37a8e8}@media(max-width:850px){.team-grid{grid-template-columns:1fr}.team-section{padding:55px 0 45px;margin-top:40px}}@media(max-width:420px){.team-card{padding:16px;gap:12px}.team-initial{flex-basis:48px;height:48px;font-size:18px}.team-card h3{font-size:20px}}
+
+/* Security gallery: match the real portrait and ultrawide screenshot proportions. */
+#seguridad .security-shots{grid-template-columns:minmax(0,0.610969fr) minmax(0,3.174905fr);align-items:start;gap:18px}
+#seguridad .security-shots .shot{display:flex;flex-direction:column;min-width:0;align-self:stretch}
+#seguridad .security-shots .shot img:not([hidden]){width:100%;height:auto;max-height:none;object-fit:contain;display:block;background:#14131d}
+#seguridad .security-session img,#seguridad .security-session .screen-fallback{aspect-ratio:479/784}
+#seguridad .security-admin img,#seguridad .security-admin .screen-fallback{aspect-ratio:835/263}
+#seguridad .security-shots .screen-fallback{min-height:0;padding:12px}
+#seguridad .security-shots figcaption{margin-top:auto;min-height:58px;display:flex;align-items:center;font-size:12px;line-height:1.45}
+#seguridad .security-shots .shot:not(.has-image) figcaption{display:none}
+@media(max-width:1050px){#seguridad .security-shots{grid-template-columns:1fr;justify-items:center;gap:20px}#seguridad .security-session{width:min(100%,290px);justify-self:center}#seguridad .security-admin{width:100%}#seguridad .security-shots .shot{align-self:start}#seguridad .security-shots figcaption{min-height:0;padding:12px 15px}}
